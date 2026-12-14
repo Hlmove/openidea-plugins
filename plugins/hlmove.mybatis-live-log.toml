@@ -3,4 +3,4 @@ repository = "https://github.com/Hlmove/openidea-mybatis-live-log"
 [[versions]]
 version = "1.2.0"
 package = "https://github.com/Hlmove/openidea-mybatis-live-log/releases/download/v1.2.0/hlmove.mybatis-live-log-1.2.0.oiplugin"
-sha256 = "39542f8d50915fc569c0aa8f481d898545687a30904c534a8f6bd563f7934b54"
+sha256 = "74a8c5a102ec49935945f28eeab0aca719705ad1951c309c9484fe08aabcabfa"
